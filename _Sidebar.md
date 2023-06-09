@@ -3,7 +3,7 @@
 <summary> 🧑🏻‍💻 Daily Scrum  </summary>
 <ul>
 
-<li><a href="C">2023.06.08.목</a></li>
+<li><a href="https://github.com/nextJS-pj/KIYOMI/wiki/2023.06.08.%EB%AA%A9">2023.06.08.목</a></li>
 
 <li><a href="">2023.06.09.금</a></li>
 
