@@ -18,7 +18,7 @@
 
 <li><a href="">2023.06.18.일</a></li>
 
-<li><a href="">2023.06.21.수</a></li>
+<li><a href="https://github.com/nextJS-pj/KIYOMI/wiki/2023.-06-.12.%EC%9B%94">2023.06.21.수</a></li>
 
 <li><a href="">2023.06.22.목</a></li>
 
